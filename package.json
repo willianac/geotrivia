@@ -1,0 +1,14 @@
+{
+  "name": "geotrivia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Geotrivia — Modern Geography Trivia Game (React + NestJS + PostgreSQL/SQLite + Docker)",
+  "scripts": {
+    "dev:api": "npm --prefix backend run start:dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend run test",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  }
+}
